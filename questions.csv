@@ -1,0 +1,61 @@
+Category,Question,OptionA,OptionB,OptionC,OptionD,CorrectOption,Points
+Science - Easy,What is the chemical symbol for water?,H2O,CO2,O2,NaCl,A,200
+Science - Easy,Which planet is closest to the Sun?,Venus,Mercury,Mars,Earth,B,200
+Science - Easy,What gas do plants absorb from the atmosphere?,Oxygen,Nitrogen,Carbon Dioxide,Hydrogen,C,200
+Science - Easy,How many bones are in the adult human body?,186,206,226,256,B,200
+Science - Easy,What is the hardest natural substance on Earth?,Gold,Iron,Diamond,Quartz,C,200
+Science - Medium,What is the chemical symbol for Gold?,Gd,Go,Ag,Au,D,400
+Science - Medium,Which planet in our solar system has the most moons?,Jupiter,Saturn,Uranus,Neptune,B,400
+Science - Medium,What is the powerhouse of the cell?,Nucleus,Ribosome,Mitochondria,Cytoplasm,C,400
+Science - Medium,At what temperature in Celsius does water boil at sea level?,90,95,100,110,C,400
+Science - Medium,Which blood type is known as the universal donor?,O negative,AB positive,A positive,B negative,A,400
+Science - Hard,What is the speed of light in a vacuum (approximately)?,300000 km/s,150000 km/s,450000 km/s,600000 km/s,A,600
+Science - Hard,Which element has the atomic number 1?,Helium,Oxygen,Hydrogen,Carbon,C,600
+Science - Hard,What part of the brain controls balance and coordination?,Cerebrum,Cerebellum,Brainstem,Hypothalamus,B,600
+Science - Hard,What is the most abundant gas in Earth's atmosphere?,Oxygen,Carbon Dioxide,Nitrogen,Argon,C,600
+Science - Hard,Who developed the theory of general relativity?,Isaac Newton,Albert Einstein,Nikola Tesla,Galileo Galilei,B,600
+Geography - Easy,What is the largest continent by land area?,Africa,North America,Asia,Europe,C,200
+Geography - Easy,Which is the longest river in the world?,Amazon River,Nile River,Yangtze River,Mississippi River,B,200
+Geography - Easy,What is the capital city of Japan?,Seoul,Beijing,Tokyo,Bangkok,C,200
+Geography - Easy,How many oceans are there on Earth?,3,4,5,7,C,200
+Geography - Easy,Which desert is the largest hot desert in the world?,Gobi Desert,Arabian Desert,Sahara Desert,Kalahari Desert,C,200
+Geography - Medium,What is the smallest country in the world by area?,Monaco,Vatican City,San Marino,Liechtenstein,B,400
+Geography - Medium,Which mountain is the highest above sea level?,K2,Kilimanjaro,Mount Everest,Mont Blanc,C,400
+Geography - Medium,What is the capital city of Australia?,Sydney,Melbourne,Canberra,Perth,C,400
+Geography - Medium,Which strait separates Asia and North America?,Strait of Gibraltar,Bering Strait,Strait of Hormuz,Strait of Malacca,B,400
+Geography - Medium,In which country is the ancient city of Petra located?,Egypt,Jordan,Syria,Lebanon,B,400
+Geography - Hard,Which country has the most natural lakes in the world?,Russia,United States,Canada,Brazil,C,600
+Geography - Hard,What is the deepest oceanic trench on Earth?,Java Trench,Puerto Rico Trench,Mariana Trench,Tonga Trench,C,600
+Geography - Hard,Which African country was never colonized by a European power?,Kenya,Ethiopia,Ghana,Nigeria,B,600
+Geography - Hard,What is the capital city of Canada?,Toronto,Vancouver,Ottawa,Montreal,C,600
+Geography - Hard,Which river flows through Paris?,Thames,Danube,Seine,Rhine,C,600
+Technology - Easy,What does CPU stand for?,Central Processing Unit,Computer Personal Unit,Central Program Utility,Control Processing Unit,A,200
+Technology - Easy,Which programming language is known for its snake logo?,Java,C++,Python,Ruby,C,200
+Technology - Easy,What does HTML stand for?,HyperText Markup Language,HighText Machine Language,HyperTool Multi Language,HyperText Machine Link,A,200
+Technology - Easy,How many bits are in one byte?,4,8,16,32,B,200
+Technology - Easy,Who is the co-founder of Microsoft?,Steve Jobs,Bill Gates,Elon Musk,Mark Zuckerberg,B,200
+Technology - Medium,Which data structure uses Last-In First-Out (LIFO) order?,Queue,Stack,Array,Linked List,B,400
+Technology - Medium,What does RAM stand for?,Read Access Memory,Random Access Memory,Run All Memory,Rapid Access Module,B,400
+Technology - Medium,Who is credited with inventing the World Wide Web?,Tim Berners-Lee,Vint Cerf,Alan Turing,Linus Torvalds,A,400
+Technology - Medium,Which sorting algorithm has an average time complexity of O(n log n)?,Bubble Sort,Insertion Sort,Merge Sort,Selection Sort,C,400
+Technology - Medium,What does SQL stand for?,Structured Query Language,Simple Query Logic,System Question Language,Standard Query List,A,400
+Technology - Hard,Who created the Linux operating system kernel?,Dennis Ritchie,Ken Thompson,Linus Torvalds,Richard Stallman,C,600
+Technology - Hard,What is the time complexity of binary search on a sorted array?,O(n),O(log n),O(n^2),O(1),B,600
+Technology - Hard,Which protocol is used to securely transfer web pages over the internet?,HTTP,FTP,HTTPS,SMTP,C,600
+Technology - Hard,In C++ which keyword is used to allocate dynamic memory?,malloc,alloc,new,create,C,600
+Technology - Hard,What year was the first iPhone released?,2005,2007,2008,2010,B,600
+General & History - Easy,In which year did World War II end?,1943,1944,1945,1946,C,200
+General & History - Easy,Who painted the Mona Lisa?,Vincent van Gogh,Pablo Picasso,Leonardo da Vinci,Michelangelo,C,200
+General & History - Easy,How many days are there in a leap year?,364,365,366,367,C,200
+General & History - Easy,Which ancient civilization built the pyramids of Giza?,Romans,Greeks,Egyptians,Mayans,C,200
+General & History - Easy,What is the currency of the United Kingdom?,Euro,Dollar,Pound Sterling,Franc,C,200
+General & History - Medium,Who was the first human to walk on the Moon?,Buzz Aldrin,Yuri Gagarin,Neil Armstrong,Michael Collins,C,400
+General & History - Medium,In which year did the Titanic sink?,1910,1912,1914,1916,B,400
+General & History - Medium,Which language has the most native speakers in the world?,English,Spanish,Mandarin Chinese,Hindi,C,400
+General & History - Medium,Who wrote the play Romeo and Juliet?,Charles Dickens,William Shakespeare,Jane Austen,Mark Twain,B,400
+General & History - Medium,How many players are on a standard football (soccer) team on the field?,9,10,11,12,C,400
+General & History - Hard,Who was the first person to travel into space?,Neil Armstrong,Yuri Gagarin,John Glenn,Alan Shepard,B,600
+General & History - Hard,Which empire was ruled by Suleiman the Magnificent?,Roman Empire,Mongol Empire,Ottoman Empire,Persian Empire,C,600
+General & History - Hard,What is the name of the famous clock tower in London?,Eiffel Tower,Big Ben (Elizabeth Tower),Leaning Tower,CN Tower,B,600
+General & History - Hard,In what year did the Berlin Wall fall?,1987,1989,1991,1993,B,600
+General & History - Hard,Which inventor is famous for the alternating current (AC) electrical system?,Thomas Edison,Nikola Tesla,Alexander Graham Bell,James Watt,B,600
